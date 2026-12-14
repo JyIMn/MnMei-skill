@@ -1,0 +1,4 @@
+interface:
+  display_name: "MM 文件整理助手"
+  short_description: "按日常用途整理文件夹，找准当前稿和已发版本，先给清单再搬迁"
+  default_prompt: "请用 $mm-workspace-steward 只读分析自带的沙龙练习目录，给我整理建议和理由。"
