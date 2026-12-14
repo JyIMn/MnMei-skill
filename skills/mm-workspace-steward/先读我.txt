@@ -1,12 +1,16 @@
-MM 文件整理助手 v1.1.0 完整版  |  第一次用，不用安装
+MM 文件整理助手 v1.2.0  |  使用说明
 
-1. 在能读文件夹的 AI 工具里打开这个文件夹。只有网页聊天框的话，就把 SKILL.md、references 里的 discovery.md 和 assets 文件夹下 practice 里的练习文件一起发给 AI。
-2. 复制这段话给 AI：
+只想整理一次
+用 AI 打开一份不含隐私的文件夹副本。把 SKILL.md 和 references 里的 discovery.md 添加到对话，再发下面这句话。
 
-请按照 SKILL.md 和 references/discovery.md 的方法，只读分析 assets/practice 里的沙龙材料（或我上传的练习文件）。不要看参考答案，也别改文件。上次发给主持人的是哪一份稿子？有哪些证据？下一步做什么？列出原位置、建议位置和理由，把不确定的留在原位。
+请只看我指定的目录，按文件整理助手的方法，列出当前稿、原始依据、建议目录和移动清单。只在聊天里给方案，不改文件，不改设置。
 
-3. 打开 assets 里的 answer.md 对答案。practice 是整理前，example 是整理后。练习材料都是虚构的。
-4. 日常规则在 assets 里的 daily-rules.md。想安装或用自己的资料，请先读 README.md。只用不含隐私的小副本练习。
+希望以后新建文件也能自动归位
+在要长期使用的项目里打开 AI。安装好本 Skill 后，发下面这句话。
 
-可以用记事本打开 .md 文件。也可以直接在这里看图文排版的说明
+请用 mm-workspace-steward，按 references/setup.md 和现有目录给我拟一份项目文件规则。写清新文件放哪、哪些路径不能动、什么要我确认。先在聊天里列出差异，不写入。
+
+对照目录和权限，确认后再授权 AI 合并到本项目。新开会话检查它能否说出项目里的规则依据。安装本身不会改项目或全局设置。
+
+安装、更新、免安装用法和撤销方法见 README.md。所有 .md 文件都可以用记事本打开。
 https://github.com/JyIMn/MnMei-skill/tree/main/skills/mm-workspace-steward

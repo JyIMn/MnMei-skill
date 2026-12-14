@@ -2,9 +2,9 @@
 
 面向 MnMei AI 社群公开分享的 Agent Skills 仓库。
 
-**来找沙龙上的文件整理方法？** [下载 MM 文件整理助手完整版 ZIP](https://github.com/JyIMn/MnMei-skill/releases/download/mm-workspace-steward-v1.1.0/mm-workspace-steward.zip) · [看新手说明](skills/mm-workspace-steward/README.md) · [复制日常规则](skills/mm-workspace-steward/assets/daily-rules.md)
+**来找沙龙上的文件整理方法？** [下载 MM 文件整理助手完整版 ZIP](https://github.com/JyIMn/MnMei-skill/releases/download/mm-workspace-steward-v1.2.0/mm-workspace-steward.zip) · [看新手说明](skills/mm-workspace-steward/README.md) · [复制日常规则](skills/mm-workspace-steward/assets/daily-rules.md)
 
-解压后先看「先读我.txt」。包里有一套虚构的读书沙龙资料，第一次练习不用安装，也不用交出自己的文件。
+解压后先看「先读我.txt」。可以只整理一次，也可以让 AI 根据现有目录[拟一份项目规则](skills/mm-workspace-steward/assets/project-rules.md)，以后创建文件时沿用。
 
 当前公开 4 个 Skill，分别用于改写指令、深入分析、跨领域协作和整理文件。
 
@@ -119,7 +119,7 @@ $mm-enhance 我想让 AI 帮我研究一个同行账号为什么火，然后给�
 ```text
 /mm-deepen 帮我分析一下为什么这个月社群续费率掉了
 /mm-range 我要给一家企业客户做一份 AI 培训报价方案
-/mm-workspace-steward 请只读分析自带的沙龙练习目录，指出哪份稿子已经发出，列出证据，不改文件。
+/mm-workspace-steward 请只读查看当前项目，建议新文件该放哪、哪些旧路径不能动。只在对话里给方案。
 ```
 
 ## 更新
