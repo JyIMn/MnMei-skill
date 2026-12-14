@@ -2,7 +2,7 @@
 
 面向 MnMei AI 社群公开分享的 Agent Skills 仓库。
 
-**来找沙龙上的文件整理方法？** [下载 MM 文件整理助手 ZIP](https://github.com/JyIMn/MnMei-skill/releases/download/mm-workspace-steward-v1.0.0/mm-workspace-steward.zip) · [看新手说明](skills/mm-workspace-steward/README.md) · [复制日常规则](skills/mm-workspace-steward/assets/daily-rules.md)
+**来找沙龙上的文件整理方法？** [下载 MM 文件整理助手完整版 ZIP](https://github.com/JyIMn/MnMei-skill/releases/download/mm-workspace-steward-v1.1.0/mm-workspace-steward.zip) · [看新手说明](skills/mm-workspace-steward/README.md) · [复制日常规则](skills/mm-workspace-steward/assets/daily-rules.md)
 
 解压后先看「先读我.txt」。包里有一套虚构的读书沙龙资料，第一次练习不用安装，也不用交出自己的文件。
 
@@ -30,6 +30,7 @@ skills/
     SKILL.md
     agents/
     assets/
+    evals/
     references/
     scripts/
 ```
@@ -41,7 +42,7 @@ skills/
 | `MM-enhance` / `mm-enhance` | 优化 Prompt、补齐上下文、澄清目标、保留原意 | [`skills/mm-enhance/SKILL.md`](skills/mm-enhance/SKILL.md) |
 | `MM-deepen` / `mm-deepen` | 做深不做大：先答专家四问（多做什么、原始素材、方法工具、外部裁判），再把任务重写成专家级版本 | [`skills/mm-deepen/SKILL.md`](skills/mm-deepen/SKILL.md) |
 | `MM-range` / `mm-range` | 跨领域组队：交付物名词换动词，按动作组队（含红队），让角色做事而不是演戏，最后外部验收 | [`skills/mm-range/SKILL.md`](skills/mm-range/SKILL.md) |
-| `MM-workspace-steward` / `mm-workspace-steward` | 整理文件夹、辨认已发版本、给新文件找位置 | [新手说明](skills/mm-workspace-steward/README.md) · [Skill](skills/mm-workspace-steward/SKILL.md) |
+| `MM-workspace-steward` / `mm-workspace-steward` | 本地和飞书文件归置、原料提炼、定稿与版本追溯、搬迁验收 | [新手说明](skills/mm-workspace-steward/README.md) · [Skill](skills/mm-workspace-steward/SKILL.md) |
 
 ## MM-enhance 适合什么场景
 
